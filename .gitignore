@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+.AppleDouble
+._*
+
+# LabVIEW user-specific files
+*.UserState
+*.lvprojstate
+*.aliases
+*.lvlps
+
+# LabVIEW temporary and backup files
+*.lvtmp
+*.vi~
+*.ctl~
+*.bak
+*.tmp
+*~
+
+# LabVIEW compiled object cache
+VIObjCache/
